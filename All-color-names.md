@@ -1,0 +1,1 @@
+This project is part of a [Colors Data](https://www.colorsdata.com/). See you soon!
